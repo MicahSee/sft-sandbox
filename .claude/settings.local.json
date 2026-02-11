@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "Bash(npm install:*)",
+      "mcp__context7__query-docs"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
